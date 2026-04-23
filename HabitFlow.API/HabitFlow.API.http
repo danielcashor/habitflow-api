@@ -1,0 +1,6 @@
+@HabitFlow.API_HostAddress = http://localhost:5241
+
+GET {{HabitFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

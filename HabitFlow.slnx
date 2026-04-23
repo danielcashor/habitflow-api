@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HabitFlow.API/HabitFlow.API.csproj" />
+  <Project Path="HabitFlow.Tests/HabitFlow.Tests.csproj" />
+</Solution>
